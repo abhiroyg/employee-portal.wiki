@@ -1,3 +1,6 @@
+Download: https://docs.djangoproject.com/en/1.9/intro/tutorial01/  
+Tutorial: https://docs.djangoproject.com/en/1.9/intro/tutorial01/  
+
 About django-admin and manage.py: https://docs.djangoproject.com/en/1.9/ref/django-admin/  
 About settings: https://docs.djangoproject.com/en/1.9/topics/settings/  
 About url dispatcher: https://docs.djangoproject.com/en/1.9/topics/http/urls/  
